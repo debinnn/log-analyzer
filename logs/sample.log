@@ -1,0 +1,20 @@
+2025-08-19 09:00:01 INFO Application started
+2025-08-19 09:01:15 WARN Disk space low
+2025-08-19 09:02:30 ERROR java.lang.NullPointerException at Main.java:42
+2025-08-19 09:03:45 ERROR java.sql.SQLException: Connection refused
+2025-08-19 09:04:10 DEBUG User login attempt
+2025-08-19 09:05:22 ERROR java.io.IOException: File not found
+2025-08-19 09:06:33 INFO User logged in
+2025-08-19 09:07:44 ERROR Connection timeout
+2025-08-19 09:08:55 WARN Deprecated API usage
+2025-08-19 09:09:10 ERROR java.lang.NullPointerException at Service.java:88
+2025-08-19 09:10:21 INFO Scheduled job executed
+2025-08-19 09:11:32 DEBUG Cache refreshed
+2025-08-19 09:12:43 ERROR java.io.FileNotFoundException: config.txt
+2025-08-19 09:13:54 ERROR java.lang.NullPointerException at Worker.java:21
+2025-08-19 09:14:05 INFO Shutdown initiated
+2025-08-19 09:15:16 ERROR java.lang.IllegalArgumentException: Invalid input
+2025-08-19 09:16:27 ERROR java.lang.NumberFormatException: For input string: "abc"
+2025-08-19 09:17:38 DEBUG Session expired
+2025-08-19 09:18:49 INFO Backup completed
+2025-08-19 09:19:00 ERROR java.lang.ClassNotFoundException: com.example.Driver

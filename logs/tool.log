@@ -1,0 +1,12 @@
+2025-08-19 21:11:17 - Starting analysis for: logs/sample.log
+2025-08-19 21:11:17 - Database connection error: org.postgresql.Driver
+2025-08-19 21:11:17 - No database connection. Result not saved.
+2025-08-19 21:45:04 - Starting analysis for: logs/sample.log
+2025-08-19 21:45:04 - Database connection error: org.postgresql.Driver
+2025-08-19 21:45:04 - No database connection. Result not saved.
+2025-08-19 21:45:18 - Starting analysis for: logs/sample.log
+2025-08-19 21:45:18 - Database connection error: org.postgresql.Driver
+2025-08-19 21:45:18 - No database connection. Result not saved.
+2025-08-19 21:45:55 - Starting analysis for: logs/sample.log
+2025-08-19 21:45:55 - Database connection error: org.postgresql.Driver
+2025-08-19 21:45:55 - No database connection. Result not saved.
